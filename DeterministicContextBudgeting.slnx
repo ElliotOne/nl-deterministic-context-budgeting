@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DeterministicContextBudgeting/DeterministicContextBudgeting.csproj" />
+  <Project Path="DeterministicContextBudgeting.Tests/DeterministicContextBudgeting.Tests.csproj" />
+</Solution>
